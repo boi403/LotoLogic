@@ -1,7 +1,7 @@
 {
   "game": "supersete",
-  "last_synced": "2026-11-26T10:31:48",
-  "n_draws": 926,
+  "last_synced": "2026-12-01T18:46:50",
+  "n_draws": 928,
   "draws": [
     {
       "contest": 1,
@@ -13891,6 +13891,36 @@
         68
       ],
       "draw_date": "2026-11-25",
+      "accumulated": true
+    },
+    {
+      "contest": 927,
+      "game": "supersete",
+      "numbers": [
+        9,
+        14,
+        21,
+        32,
+        42,
+        50,
+        61
+      ],
+      "draw_date": "2026-11-27",
+      "accumulated": true
+    },
+    {
+      "contest": 928,
+      "game": "supersete",
+      "numbers": [
+        7,
+        11,
+        24,
+        33,
+        46,
+        57,
+        62
+      ],
+      "draw_date": "2026-11-30",
       "accumulated": true
     }
   ]
