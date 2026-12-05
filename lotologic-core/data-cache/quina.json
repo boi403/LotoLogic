@@ -1,7 +1,7 @@
 {
   "game": "quina",
-  "last_synced": "2026-12-04T02:54:37",
-  "n_draws": 7177,
+  "last_synced": "2026-12-05T10:17:53",
+  "n_draws": 7178,
   "draws": [
     {
       "contest": 1,
@@ -93302,6 +93302,19 @@
         71
       ],
       "draw_date": "2026-12-03",
+      "accumulated": true
+    },
+    {
+      "contest": 7178,
+      "game": "quina",
+      "numbers": [
+        20,
+        23,
+        26,
+        48,
+        79
+      ],
+      "draw_date": "2026-12-04",
       "accumulated": true
     }
   ]
