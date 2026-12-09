@@ -1,7 +1,7 @@
 {
   "game": "megasena",
-  "last_synced": "2026-12-04T02:54:37",
-  "n_draws": 3094,
+  "last_synced": "2026-12-09T14:23:01",
+  "n_draws": 3096,
   "draws": [
     {
       "contest": 1,
@@ -43317,6 +43317,34 @@
         53
       ],
       "draw_date": "2026-12-03",
+      "accumulated": true
+    },
+    {
+      "contest": 3095,
+      "game": "megasena",
+      "numbers": [
+        33,
+        36,
+        44,
+        46,
+        47,
+        60
+      ],
+      "draw_date": "2026-12-06",
+      "accumulated": false
+    },
+    {
+      "contest": 3096,
+      "game": "megasena",
+      "numbers": [
+        28,
+        30,
+        36,
+        44,
+        53,
+        59
+      ],
+      "draw_date": "2026-12-08",
       "accumulated": true
     }
   ]

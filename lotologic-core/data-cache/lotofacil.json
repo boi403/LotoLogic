@@ -1,7 +1,7 @@
 {
   "game": "lotofacil",
-  "last_synced": "2026-12-05T10:17:53",
-  "n_draws": 3846,
+  "last_synced": "2026-12-09T14:23:02",
+  "n_draws": 3849,
   "draws": [
     {
       "contest": 1,
@@ -88459,6 +88459,75 @@
         24
       ],
       "draw_date": "2026-12-04",
+      "accumulated": false
+    },
+    {
+      "contest": 3847,
+      "game": "lotofacil",
+      "numbers": [
+        1,
+        2,
+        5,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        23,
+        24
+      ],
+      "draw_date": "2026-12-06",
+      "accumulated": false
+    },
+    {
+      "contest": 3848,
+      "game": "lotofacil",
+      "numbers": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22,
+        23,
+        25
+      ],
+      "draw_date": "2026-12-07",
+      "accumulated": false
+    },
+    {
+      "contest": 3849,
+      "game": "lotofacil",
+      "numbers": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "draw_date": "2026-12-08",
       "accumulated": false
     }
   ]
