@@ -1,7 +1,7 @@
 {
   "game": "duplasena",
-  "last_synced": "2026-12-09T14:23:05",
-  "n_draws": 3041,
+  "last_synced": "2026-12-11T17:44:11",
+  "n_draws": 3042,
   "draws": [
     {
       "contest": 1,
@@ -42575,6 +42575,20 @@
         42
       ],
       "draw_date": "2026-12-07",
+      "accumulated": true
+    },
+    {
+      "contest": 3042,
+      "game": "duplasena",
+      "numbers": [
+        3,
+        4,
+        10,
+        21,
+        45,
+        48
+      ],
+      "draw_date": "2026-12-09",
       "accumulated": true
     }
   ]
