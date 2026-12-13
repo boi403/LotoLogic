@@ -1,7 +1,7 @@
 {
   "game": "maismilionaria",
-  "last_synced": "2026-12-11T17:44:12",
-  "n_draws": 414,
+  "last_synced": "2026-12-13T15:39:10",
+  "n_draws": 415,
   "draws": [
     {
       "contest": 1,
@@ -5797,6 +5797,20 @@
         46
       ],
       "draw_date": "2026-12-09",
+      "accumulated": true
+    },
+    {
+      "contest": 415,
+      "game": "maismilionaria",
+      "numbers": [
+        17,
+        18,
+        19,
+        22,
+        24,
+        25
+      ],
+      "draw_date": "2026-12-11",
       "accumulated": true
     }
   ]
