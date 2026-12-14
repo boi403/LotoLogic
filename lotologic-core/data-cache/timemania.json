@@ -1,7 +1,7 @@
 {
   "game": "timemania",
-  "last_synced": "2026-12-11T17:44:11",
-  "n_draws": 2463,
+  "last_synced": "2026-12-14T16:57:31",
+  "n_draws": 2464,
   "draws": [
     {
       "contest": 1,
@@ -36946,6 +36946,21 @@
         65
       ],
       "draw_date": "2026-12-10",
+      "accumulated": true
+    },
+    {
+      "contest": 2480,
+      "game": "timemania",
+      "numbers": [
+        3,
+        24,
+        30,
+        49,
+        59,
+        67,
+        75
+      ],
+      "draw_date": "2026-12-13",
       "accumulated": true
     }
   ]
