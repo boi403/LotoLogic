@@ -1,7 +1,7 @@
 {
   "game": "lotofacil",
-  "last_synced": "2026-12-17T08:08:11",
-  "n_draws": 3856,
+  "last_synced": "2026-12-18T07:50:35",
+  "n_draws": 3857,
   "draws": [
     {
       "contest": 1,
@@ -88689,6 +88689,29 @@
         25
       ],
       "draw_date": "2026-12-16",
+      "accumulated": false
+    },
+    {
+      "contest": 3857,
+      "game": "lotofacil",
+      "numbers": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        12,
+        14,
+        15,
+        17,
+        18,
+        19,
+        22,
+        25
+      ],
+      "draw_date": "2026-12-17",
       "accumulated": false
     }
   ]
