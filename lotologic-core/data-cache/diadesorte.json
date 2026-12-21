@@ -1,7 +1,7 @@
 {
   "game": "diadesorte",
-  "last_synced": "2026-12-19T07:31:56",
-  "n_draws": 1376,
+  "last_synced": "2026-12-21T08:30:07",
+  "n_draws": 1377,
   "draws": [
     {
       "contest": 1,
@@ -20641,6 +20641,21 @@
         29
       ],
       "draw_date": "2026-12-18",
+      "accumulated": true
+    },
+    {
+      "contest": 1377,
+      "game": "diadesorte",
+      "numbers": [
+        6,
+        7,
+        8,
+        11,
+        27,
+        30,
+        31
+      ],
+      "draw_date": "2026-12-19",
       "accumulated": true
     }
   ]
