@@ -1,7 +1,7 @@
 {
   "game": "lotomania",
-  "last_synced": "2026-12-22T08:32:59",
-  "n_draws": 3014,
+  "last_synced": "2026-12-24T08:23:51",
+  "n_draws": 3015,
   "draws": [
     {
       "contest": 1,
@@ -84393,6 +84393,34 @@
         96
       ],
       "draw_date": "2026-12-21",
+      "accumulated": true
+    },
+    {
+      "contest": 3015,
+      "game": "lotomania",
+      "numbers": [
+        9,
+        18,
+        21,
+        24,
+        31,
+        39,
+        42,
+        45,
+        50,
+        51,
+        61,
+        65,
+        74,
+        75,
+        79,
+        85,
+        88,
+        95,
+        96,
+        99
+      ],
+      "draw_date": "2026-12-23",
       "accumulated": true
     }
   ]
